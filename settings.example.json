@@ -1,0 +1,14 @@
+{
+  "tracking_port": 8501,
+  "public_base_url": "",
+  "demo_client_meter": 1021,
+
+  "gov_contact":    { "email": "", "phone": "", "telegram_chat_id": "" },
+  "client_contact": { "email": "", "phone": "", "telegram_chat_id": "" },
+  "crew_contact":   { "phone": "" },
+
+  "smtp":     { "enabled": false, "host": "smtp.gmail.com", "port": 465,
+                "user": "", "app_password": "", "from_name": "Grid Control (demo)" },
+  "telegram": { "enabled": false, "bot_token": "" },
+  "twilio":   { "enabled": false, "account_sid": "", "auth_token": "", "from_number": "" }
+}
